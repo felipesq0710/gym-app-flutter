@@ -408,7 +408,7 @@ class _UpdatesListMock extends StatelessWidget {
 
     final items = const [
       ("Felipe", "Enviou fotos • hoje"),
-      ("Mariana", "Peso atualizado • ontem"),
+      ("", "Peso atualizado • ontem"),
       ("João", "Check-in feito • 2 dias"),
     ];
 

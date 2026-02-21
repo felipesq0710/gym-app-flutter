@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:gym_app_fix/pages/updates_page.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -197,7 +198,14 @@ class _LoginPageState extends State<LoginPage> {
     return SizedBox(
       height: 52,
       child: ElevatedButton(
-        onPressed: _canSubmit ? _submit : null,
+        onPressed: () {
+          Navigator.push(
+  context,
+  MaterialPageRoute(
+    builder: (_) => const UpdatesPage(studentName: "Felipe", isProfessor: false),
+  ),
+);
+        },
         child: _isLoading
             ? const SizedBox(
                 height: 22,
